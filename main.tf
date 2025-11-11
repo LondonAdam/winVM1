@@ -13,7 +13,7 @@ provider "azurerm" {
 }
 
 resource "azurerm_resource_group" "rgDestroyMe" {
-  name     = "rgDestroyMeNow"
+  name     = "rgDestroyMeToday"
   location = "UK South"
   tags     = { enviroment = "dev" }
 }
