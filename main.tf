@@ -12,6 +12,15 @@ provider "azurerm" {
   features {}
 }
 
+terraform {
+  backend "azurerm" {
+    resource_group_name  = "rgHTTnonProdAdmin"
+    storage_account_name = "tfstatehttdev"
+    container_name       = "tfstate"
+    key                  = "terraform.tfstate"
+  }
+}
+
 resource "azurerm_resource_group" "rgDestroyMe" {
   name     = "rgDestroyMern"
   location = "UK South"
