@@ -104,7 +104,7 @@ resource "azurerm_windows_virtual_machine" "demo-vm" {
   resource_group_name = azurerm_resource_group.rgDestroyMe.name
   size                = "Standard_F2"
   admin_username      = "change!!"
-  admin_password      = "change!!"
+  admin_password      = "change!!!"
 
 
   source_image_reference {
